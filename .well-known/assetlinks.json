@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.dijitaldurbun.yakincami",
+    "sha256_cert_fingerprints": ["6F:2B:FD:56:02:1A:7A:6A:94:17:2D:D7:6C:44:75:F4:F3:A4:FC:38:8C:73:DF:65:D8:B0:D2:E4:F8:41:31:DD"]
+  }
+}]
